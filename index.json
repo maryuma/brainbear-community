@@ -145,5 +145,19 @@
     "path": "decks/chemistry/chemistry-unit-4-5-test-1-54c2f788a4.json",
     "publishedAt": "2026-10-30T03:00:43.597Z",
     "cardCount": 27
+  },
+  {
+    "id": "c30552680d",
+    "type": "deck",
+    "title": "Arabic Book 2 Midterms",
+    "subject": "Arabic",
+    "tags": [
+      "Grade 10",
+      "QCA"
+    ],
+    "author": "Maryum",
+    "path": "decks/arabic/arabic-book-2-midterms-c30552680d.json",
+    "publishedAt": "2026-12-10T00:24:11.304Z",
+    "cardCount": 200
   }
 ]
