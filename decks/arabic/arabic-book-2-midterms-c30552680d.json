@@ -1,0 +1,820 @@
+{
+  "schemaVersion": "brainbear.deck.v1",
+  "id": "c30552680d",
+  "type": "deck",
+  "title": "Arabic Book 2 Midterms",
+  "subject": "Arabic",
+  "description": "Lessons 1-6",
+  "tags": [
+    "Grade 10",
+    "QCA"
+  ],
+  "cards": [
+    {
+      "front": "كَيْفَ",
+      "back": "How"
+    },
+    {
+      "front": "حَالٌ",
+      "back": "State"
+    },
+    {
+      "front": "كَمْ",
+      "back": "How much/many?"
+    },
+    {
+      "front": "كُمٌّ (أَكْمَامٌ)",
+      "back": "Sleeve"
+    },
+    {
+      "front": "أَخٌ (إِخْوَةٌ)",
+      "back": "Brother"
+    },
+    {
+      "front": "كَثِيرٌ",
+      "back": "A lot / Many"
+    },
+    {
+      "front": "فَقَطْ",
+      "back": "Only"
+    },
+    {
+      "front": "أَمْ",
+      "back": "Or?"
+    },
+    {
+      "front": "تَاجِرٌ (تُجَّارٌ)",
+      "back": "Trader/Merchant"
+    },
+    {
+      "front": "الهِنْدُ",
+      "back": "India"
+    },
+    {
+      "front": "أُخْتٌ (أَخَوَاتٌ)",
+      "back": "Sister"
+    },
+    {
+      "front": "زَمِيلٌ (زُمَلَاءُ)",
+      "back": "Classmate"
+    },
+    {
+      "front": "طَالِبَةٌ (طَالِبَاتٌ)",
+      "back": "Student (female)"
+    },
+    {
+      "front": "خَرَجَ (يَخْرُجُ)",
+      "back": "He left"
+    },
+    {
+      "front": "الآنَ",
+      "back": "Now"
+    },
+    {
+      "front": "كَسْلَانُ",
+      "back": "Lazy"
+    },
+    {
+      "front": "فَصْلٌ",
+      "back": "Class"
+    },
+    {
+      "front": "مُتَزَوِّجٌ",
+      "back": "Married"
+    },
+    {
+      "front": "مَعَ",
+      "back": "With"
+    },
+    {
+      "front": "مُجْتَهِدٌ",
+      "back": "Hardworking"
+    },
+    {
+      "front": "سَاعَةٌ",
+      "back": "Watch"
+    },
+    {
+      "front": "غَنِيٌّ",
+      "back": "Rich"
+    },
+    {
+      "front": "جَمِيلٌ",
+      "back": "Beautiful"
+    },
+    {
+      "front": "جَدِيدٌ",
+      "back": "New"
+    },
+    {
+      "front": "اليَابَانُ",
+      "back": "Japan"
+    },
+    {
+      "front": "صَعْبٌ",
+      "back": "Difficult"
+    },
+    {
+      "front": "غَالٍ",
+      "back": "Expensive"
+    },
+    {
+      "front": "سَهْلٌ",
+      "back": "Easy"
+    },
+    {
+      "front": "رَخِيصٌ",
+      "back": "Cheap"
+    },
+    {
+      "front": "بَارِدٌ",
+      "back": "Cold"
+    },
+    {
+      "front": "جِدًّا",
+      "back": "Very"
+    },
+    {
+      "front": "مُهَنْدِسٌ",
+      "back": "Engineer"
+    },
+    {
+      "front": "رُوبِيَّةٌ (رُوبِيَّاتٌ)",
+      "back": "Rupee"
+    },
+    {
+      "front": "طَالِبٌ (طُلَّابٌ)",
+      "back": "Student"
+    },
+    {
+      "front": "ذَكِيٌّ (أَذْكِيَاءُ)",
+      "back": "Intelligent"
+    },
+    {
+      "front": "الصِّينُ",
+      "back": "China"
+    },
+    {
+      "front": "صَفْحَةٌ (صَفَحَاتٌ)",
+      "back": "Page"
+    },
+    {
+      "front": "نَصَارَى",
+      "back": "Christian"
+    },
+    {
+      "front": "دُولَارٌ (دُولَارَاتٌ)",
+      "back": "Dollar"
+    },
+    {
+      "front": "يَهُودِيٌّ (يَهُودٌ)",
+      "back": "Jew"
+    },
+    {
+      "front": "أَعْزَبُ (أَعْزَابٌ)",
+      "back": "Single"
+    },
+    {
+      "front": "خَالَةٌ",
+      "back": "Aunt (maternal)"
+    },
+    {
+      "front": "غَبِيٌّ (أَغْبِيَاءُ)",
+      "back": "Foolish"
+    },
+    {
+      "front": "قَرِيبٌ",
+      "back": "Near"
+    },
+    {
+      "front": "مِائَةٌ (مِائَاتٌ)",
+      "back": "Hundred"
+    },
+    {
+      "front": "بَعِيدٌ",
+      "back": "Far"
+    },
+    {
+      "front": "أَلْفٌ (أُلُوفٌ)",
+      "back": "Thousand"
+    },
+    {
+      "front": "مُدِيرٌ",
+      "back": "Principal"
+    },
+    {
+      "front": "لِحْيَةٌ",
+      "back": "Beard"
+    },
+    {
+      "front": "مُسَطَّرٌ",
+      "back": "Lined"
+    },
+    {
+      "front": "تِلْفَازٌ",
+      "back": "Television"
+    },
+    {
+      "front": "عِلْمٌ",
+      "back": "Knowledge"
+    },
+    {
+      "front": "الوِلَايَاتُ المُتَّحِدَةُ",
+      "back": "The United States"
+    },
+    {
+      "front": "خُلُقٌ (أَخْلَاقٌ)",
+      "back": "Character / Manners"
+    },
+    {
+      "front": "أَهْلًا",
+      "back": "Welcome"
+    },
+    {
+      "front": "سَهْلًا",
+      "back": "Welcome"
+    },
+    {
+      "front": "مَرْحَبًا",
+      "back": "Welcome to you"
+    },
+    {
+      "front": "سُرُورٌ",
+      "back": "Happy"
+    },
+    {
+      "front": "مَنَارَةٌ (مَنَائِرُ)",
+      "back": "Minaret"
+    },
+    {
+      "front": "لِقَاءٌ",
+      "back": "Meeting"
+    },
+    {
+      "front": "نَاجِحٌ (نَاجِحُونَ)",
+      "back": "Successful"
+    },
+    {
+      "front": "اسْمٌ",
+      "back": "Name / Noun"
+    },
+    {
+      "front": "اخْتِبَارٌ",
+      "back": "Exam"
+    },
+    {
+      "front": "وَاشِنْطُونُ",
+      "back": "Washington"
+    },
+    {
+      "front": "مَعْجَمٌ (مَعَاجِمُ)",
+      "back": "Dictionary"
+    },
+    {
+      "front": "نِيُويُورْك",
+      "back": "New York"
+    },
+    {
+      "front": "حَقِيبَةٌ",
+      "back": "Bag / Purse"
+    },
+    {
+      "front": "ابْنٌ (أَبْنَاءٌ)",
+      "back": "Boy"
+    },
+    {
+      "front": "غُرْفَةٌ",
+      "back": "Room"
+    },
+    {
+      "front": "بَعْضُ",
+      "back": "Some"
+    },
+    {
+      "front": "بَلَدٌ",
+      "back": "Country"
+    },
+    {
+      "front": "صِغَارٌ",
+      "back": "Small"
+    },
+    {
+      "front": "المَدْرَسَةُ الِابْتِدَائِيَّةُ",
+      "back": "Primary School"
+    },
+    {
+      "front": "دَفْتَرٌ",
+      "back": "Notebook"
+    },
+    {
+      "front": "المَدْرَسَةُ المُتَوَسِّطَةُ",
+      "back": "Middle School"
+    },
+    {
+      "front": "خَطٌّ",
+      "back": "Writing"
+    },
+    {
+      "front": "نَهْرٌ (أَنْهَارٌ)",
+      "back": "River"
+    },
+    {
+      "front": "مَا شَاءَ اللهُ",
+      "back": "What Allah willed"
+    },
+    {
+      "front": "بَرْقِيّةٌ (بَرْقِيَّاتٌ)",
+      "back": "Telegram"
+    },
+    {
+      "front": "شُكْرًا",
+      "back": "Thanks"
+    },
+    {
+      "front": "مَصْرِفٌ (مَصَارِفُ)",
+      "back": "Bank"
+    },
+    {
+      "front": "فَتًى (فِتْيَةٌ)",
+      "back": "Young boy"
+    },
+    {
+      "front": "مَكْتَبُ البَرِيدِ",
+      "back": "Post Office"
+    },
+    {
+      "front": "شَقِيقٌ (أَشِقَّاءُ)",
+      "back": "Full brother"
+    },
+    {
+      "front": "جَيِّدًا",
+      "back": "Good"
+    },
+    {
+      "front": "مَهْجَعٌ (مَهَاجِعُ)",
+      "back": "Dormitory"
+    },
+    {
+      "front": "جَيْبٌ (جُيُوبٌ)",
+      "back": "Pocket"
+    },
+    {
+      "front": "حَسَنٌ",
+      "back": "Good"
+    },
+    {
+      "front": "مَدِينَةٌ",
+      "back": "City"
+    },
+    {
+      "front": "وَاسِعٌ",
+      "back": "Wide"
+    },
+    {
+      "front": "مُنَوَّرَةٌ",
+      "back": "Enlightened"
+    },
+    {
+      "front": "نَافِذَةٌ (نَوَافِذُ)",
+      "back": "Window"
+    },
+    {
+      "front": "فَتَاةٌ (فَتَيَاتٌ)",
+      "back": "Young lady"
+    },
+    {
+      "front": "مِرْحَاضٌ (مَرَاحِيضُ)",
+      "back": "Toilet"
+    },
+    {
+      "front": "نَائِمٌ",
+      "back": "Sleeping"
+    },
+    {
+      "front": "نَظِيفٌ",
+      "back": "Clean"
+    },
+    {
+      "front": "جَوْعَانُ",
+      "back": "Hungry"
+    },
+    {
+      "front": "سَرِيرٌ (سُرُرٌ)",
+      "back": "Bed"
+    },
+    {
+      "front": "طِفْلٌ",
+      "back": "Child / Baby"
+    },
+    {
+      "front": "سِنٌّ",
+      "back": "Tooth / Age"
+    },
+    {
+      "front": "كَبِيرٌ (كِبَارٌ)",
+      "back": "Big / Elder"
+    },
+    {
+      "front": "لَبَنٌ",
+      "back": "Milk"
+    },
+    {
+      "front": "المَكْتَبَةُ",
+      "back": "Library"
+    },
+    {
+      "front": "شَايٌ",
+      "back": "Tea"
+    },
+    {
+      "front": "مُمَرِّضَةٌ",
+      "back": "Nurse"
+    },
+    {
+      "front": "القَاهِرَةُ",
+      "back": "Cairo"
+    },
+    {
+      "front": "شَهْرٌ",
+      "back": "Month"
+    },
+    {
+      "front": "الرِّيَاضُ",
+      "back": "Riyadh"
+    },
+    {
+      "front": "جَاءَ (يَجِيءُ)",
+      "back": "He came"
+    },
+    {
+      "front": "فُنْدُقٌ (فَنَادِقُ)",
+      "back": "Hotel"
+    },
+    {
+      "front": "أَمْسِ",
+      "back": "Yesterday"
+    },
+    {
+      "front": "الفَرَنْسِيَّةُ",
+      "back": "French"
+    },
+    {
+      "front": "امْرَأَةٌ (نِسَاءٌ)",
+      "back": "Woman"
+    },
+    {
+      "front": "لَاعِبٌ (لَاعِبُونَ)",
+      "back": "Player"
+    },
+    {
+      "front": "مَوْزٌ",
+      "back": "Banana"
+    },
+    {
+      "front": "كَسْلَانُ (كُسَالَى)",
+      "back": "Lazy"
+    },
+    {
+      "front": "عِنَبٌ",
+      "back": "Grape"
+    },
+    {
+      "front": "خَالٌ",
+      "back": "Uncle (maternal)"
+    },
+    {
+      "front": "أَيْنَ",
+      "back": "Where?"
+    },
+    {
+      "front": "شَمْسٌ",
+      "back": "Sun"
+    },
+    {
+      "front": "قَمَرٌ",
+      "back": "Moon"
+    },
+    {
+      "front": "أَبُوكَ",
+      "back": "Your father"
+    },
+    {
+      "front": "جَارٌ (جِيرَانٌ)",
+      "back": "Neighbor"
+    },
+    {
+      "front": "ذَهَبَ (يَذْهَبُ)",
+      "back": "He went"
+    },
+    {
+      "front": "فَقِيرٌ",
+      "back": "Poor"
+    },
+    {
+      "front": "سُوقٌ",
+      "back": "Market"
+    },
+    {
+      "front": "دَرْسٌ (دُرُوسٌ)",
+      "back": "Lesson"
+    },
+    {
+      "front": "جَامِعَةٌ",
+      "back": "University"
+    },
+    {
+      "front": "شَهِيرٌ",
+      "back": "Famous"
+    },
+    {
+      "front": "أَمَا",
+      "back": "Did … not?"
+    },
+    {
+      "front": "قَدِيمٌ",
+      "back": "Old"
+    },
+    {
+      "front": "رَجَعَ (يَرْجِعُ)",
+      "back": "He returned"
+    },
+    {
+      "front": "قَوِيٌّ",
+      "back": "Strong"
+    },
+    {
+      "front": "بَعْدَ",
+      "back": "After"
+    },
+    {
+      "front": "رَأَى (يَرَى)",
+      "back": "He saw"
+    },
+    {
+      "front": "الأُولَى الحِصَّةُ",
+      "back": "First period"
+    },
+    {
+      "front": "مَنَامٌ",
+      "back": "Dream"
+    },
+    {
+      "front": "لَا بَأْسَ",
+      "back": "No worries"
+    },
+    {
+      "front": "كَوْكَبٌ (كَوَاكِبُ)",
+      "back": "Star"
+    },
+    {
+      "front": "طَبِيبٌ",
+      "back": "Doctor"
+    },
+    {
+      "front": "ثَمَنٌ",
+      "back": "Price"
+    },
+    {
+      "front": "مَتَى",
+      "back": "When?"
+    },
+    {
+      "front": "سَنَةٌ",
+      "back": "Year"
+    },
+    {
+      "front": "عَمٌّ",
+      "back": "Uncle (paternal)"
+    },
+    {
+      "front": "اليَوْمُ",
+      "back": "Today / The day"
+    },
+    {
+      "front": "مَلْعَبٌ",
+      "back": "Playground"
+    },
+    {
+      "front": "جُزْءٌ",
+      "back": "Part"
+    },
+    {
+      "front": "مَطْبَخٌ",
+      "back": "Kitchen"
+    },
+    {
+      "front": "عَالَمٌ",
+      "back": "World"
+    },
+    {
+      "front": "مَطَارٌ",
+      "back": "Airport"
+    },
+    {
+      "front": "فَرِيقٌ (فُرَقَاءُ)",
+      "back": "Team"
+    },
+    {
+      "front": "مُسْتَشْفَى",
+      "back": "Hospital"
+    },
+    {
+      "front": "جُدَّةٌ",
+      "back": "Jeddah"
+    },
+    {
+      "front": "بَقَّالٌ",
+      "back": "Grocer"
+    },
+    {
+      "front": "قَالَ (يَقُولُ)",
+      "back": "He said"
+    },
+    {
+      "front": "فَجْرٌ",
+      "back": "Dawn"
+    },
+    {
+      "front": "جَلَسَ (يَجْلِسُ)",
+      "back": "He sat"
+    },
+    {
+      "front": "سَمِعَ (يَسْمَعُ)",
+      "back": "He listened"
+    },
+    {
+      "front": "دَرَسَ (يَدْرُسُ)",
+      "back": "He studied"
+    },
+    {
+      "front": "عَصًا",
+      "back": "Stick"
+    },
+    {
+      "front": "فَعَلَ (يَفْعَلُ)",
+      "back": "He did"
+    },
+    {
+      "front": "النَّاسُ",
+      "back": "The people"
+    },
+    {
+      "front": "فَتَحَ (يَفْتَحُ)",
+      "back": "He opened"
+    },
+    {
+      "front": "دَخَلَ (يَدْخُلُ)",
+      "back": "He entered"
+    },
+    {
+      "front": "خُبْزٌ",
+      "back": "Bread"
+    },
+    {
+      "front": "غَسَلَ (يَغْسِلُ)",
+      "back": "He washed"
+    },
+    {
+      "front": "كَسَرَ (يَكْسِرُ)",
+      "back": "He broke"
+    },
+    {
+      "front": "دُكَّانٌ (دَكَاكِينُ)",
+      "back": "Store / Shop"
+    },
+    {
+      "front": "فَهِمَ (يَفْهَمُ)",
+      "back": "He understood"
+    },
+    {
+      "front": "قَرَأَ (يَقْرَأُ)",
+      "back": "He read"
+    },
+    {
+      "front": "جَيِّدًا",
+      "back": "Well"
+    },
+    {
+      "front": "كَرِهَ (يَكْرَهُ)",
+      "back": "He disliked"
+    },
+    {
+      "front": "كَتَبَ (يَكْتُبُ)",
+      "back": "He wrote"
+    },
+    {
+      "front": "مُنَافِقٌ",
+      "back": "Hypocrite"
+    },
+    {
+      "front": "سُؤَالٌ (أَسْئِلَةٌ)",
+      "back": "Question"
+    },
+    {
+      "front": "جَعَلَ (يَجْعَلُ)",
+      "back": "He made"
+    },
+    {
+      "front": "حَفِظَ (يَحْفَظُ)",
+      "back": "He memorized"
+    },
+    {
+      "front": "خَلَقَ (يَخْلُقُ)",
+      "back": "He created"
+    },
+    {
+      "front": "جَوَابٌ (أَجْوِبَةٌ)",
+      "back": "Answer / Response"
+    },
+    {
+      "front": "جُنْدِيٌّ",
+      "back": "Soldier"
+    },
+    {
+      "front": "شَرِبَ (يَشْرَبُ)",
+      "back": "He drank"
+    },
+    {
+      "front": "سَارِقٌ",
+      "back": "Thief"
+    },
+    {
+      "front": "سَبُّورَةٌ",
+      "back": "Blackboard"
+    },
+    {
+      "front": "خَبَرٌ (أَخْبَارٌ)",
+      "back": "News"
+    },
+    {
+      "front": "تِينٌ",
+      "back": "Fig"
+    },
+    {
+      "front": "صَبَاحٌ",
+      "back": "Morning"
+    },
+    {
+      "front": "أَكَلَ (يَأْكُلُ)",
+      "back": "He ate"
+    },
+    {
+      "front": "خَدَعَ (يَخْدَعُ)",
+      "back": "He deceived"
+    },
+    {
+      "front": "عَلِمَ (يَعْلَمُ)",
+      "back": "He learned"
+    },
+    {
+      "front": "ضَرَبَ (يَضْرِبُ)",
+      "back": "He hit"
+    },
+    {
+      "front": "قَتَلَ (يَقْتُلُ)",
+      "back": "He killed"
+    },
+    {
+      "front": "مِنْدِيلٌ",
+      "back": "Handkerchief"
+    },
+    {
+      "front": "حَيَّةٌ (حَيَّاتٌ)",
+      "back": "Snake"
+    },
+    {
+      "front": "عِمَارَةٌ (عَمَائِرُ)",
+      "back": "Building"
+    },
+    {
+      "front": "قَهْوَةٌ",
+      "back": "Coffee"
+    },
+    {
+      "front": "شَقَّةٌ (شِقَقٌ)",
+      "back": "Flat / Apartment"
+    },
+    {
+      "front": "بُنَيَّ",
+      "back": "My little son"
+    },
+    {
+      "front": "دَقِيقَةٌ (دَقَائِقُ)",
+      "back": "Minute"
+    },
+    {
+      "front": "قَبْلَ",
+      "back": "Before"
+    },
+    {
+      "front": "قَرْيَةٌ",
+      "back": "Village"
+    }
+  ],
+  "author": {
+    "displayName": "Maryum"
+  },
+  "license": "CC-BY-4.0",
+  "publishedAt": "2026-12-10T00:24:11.304Z",
+  "ownerHash": "08e32884e9d2e08561d6144b6a558a0af50037f582215f496fec8b3357880f87"
+}
