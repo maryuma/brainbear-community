@@ -211,14 +211,6 @@
       "back": "A stated or implied central idea/thesis develops throughout the interview."
     },
     {
-      "front": "How do examples support a central idea?",
-      "back": "Examples support the central idea, and transitions connect ideas."
-    },
-    {
-      "front": "How do diction and syntax create mood and develop theme?",
-      "back": "Authors’ word choices and sentence structures shape mood and develop theme."
-    },
-    {
       "front": "Tone and contrast in The Censors",
       "back": "A narrator’s calm tone can contrast with disturbing events and affect readers."
     },
@@ -377,18 +369,6 @@
     {
       "front": "Synthesizing information",
       "back": "Combine information from several sources to develop an informed understanding."
-    },
-    {
-      "front": "Evaluating presentations",
-      "back": "Evaluate organization, supporting evidence, and the use of media relative to the presentation’s purpose."
-    },
-    {
-      "front": "Listening and responding",
-      "back": "Listen actively and respond with clear explanations and supporting evidence."
-    },
-    {
-      "front": "Unit 2 essential question: Do people need to belong?",
-      "back": "The unit asks whether belonging is necessary for people."
     },
     {
       "front": "contradict",
@@ -563,10 +543,6 @@
       "back": "A logical fallacy that assumes that because one event happened after another, the first caused the second."
     },
     {
-      "front": "Monitoring comprehension",
-      "back": "Monitor comprehension by rereading, annotating, asking questions, and clarifying confusing passages."
-    },
-    {
       "front": "Generating questions",
       "back": "Generate questions before, during, and after reading to deepen understanding."
     },
@@ -593,10 +569,6 @@
     {
       "front": "Foreign words and phrases in English",
       "back": "Determine meanings of foreign words/phrases (including status quo and coup d’état) and use them correctly."
-    },
-    {
-      "front": "Technical vocabulary resources",
-      "back": "Use dictionaries and other resources to clarify and confirm technical word meanings."
     },
     {
       "front": "Historical and cultural setting in The Metamorphosis",
@@ -759,6 +731,6 @@
     "displayName": "Maryum"
   },
   "license": "CC-BY-4.0",
-  "publishedAt": "2026-12-11T00:32:19.079Z",
+  "publishedAt": "2026-12-11T00:58:28.871Z",
   "ownerHash": "08e32884e9d2e08561d6144b6a558a0af50037f582215f496fec8b3357880f87"
 }
