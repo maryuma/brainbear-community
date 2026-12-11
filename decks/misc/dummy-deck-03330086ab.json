@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "brainbear.deck.v1",
+  "id": "03330086ab",
+  "type": "deck",
+  "title": "dummy deck",
+  "subject": "…",
+  "description": "",
+  "tags": [],
+  "cards": [
+    {
+      "front": "Photosynthesis",
+      "back": "The process by which plants convert light into chemical energy."
+    },
+    {
+      "front": "Mitochondria",
+      "back": "“The powerhouse of the cell,” producing ATP."
+    },
+    {
+      "front": "ATP",
+      "back": "ATP is produced by mitochondria."
+    },
+    {
+      "front": "DNA",
+      "back": "The molecule that carries genetic instructions."
+    },
+    {
+      "front": "Osmosis",
+      "back": "Diffusion of water across a semi-permeable membrane."
+    },
+    {
+      "front": "Enzyme",
+      "back": "A protein that speeds up chemical reactions."
+    }
+  ],
+  "author": {
+    "displayName": "LA"
+  },
+  "license": "CC-BY-4.0",
+  "publishedAt": "2026-12-11T03:22:20.665Z",
+  "ownerHash": "2b8a6c5079ed0d020670aef02f74e20bdf64ed05e8e3a95c654058f543bc4c7d"
+}
