@@ -159,5 +159,19 @@
     "path": "decks/arabic/arabic-book-2-midterms-c30552680d.json",
     "publishedAt": "2026-12-10T00:24:11.304Z",
     "cardCount": 200
+  },
+  {
+    "id": "6f99a93a9b",
+    "type": "deck",
+    "title": "English II Honors Midterm Study Guide",
+    "subject": "English",
+    "tags": [
+      "Grade 10",
+      "QCA"
+    ],
+    "author": "Maryum",
+    "path": "decks/english/english-ii-honors-midterm-study-guide-6f99a93a9b.json",
+    "publishedAt": "2026-12-11T00:32:19.079Z",
+    "cardCount": 186
   }
 ]
