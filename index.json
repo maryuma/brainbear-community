@@ -173,5 +173,16 @@
     "path": "decks/english/english-ii-honors-midterm-study-guide-6f99a93a9b.json",
     "publishedAt": "2026-12-11T00:58:28.871Z",
     "cardCount": 179
+  },
+  {
+    "id": "03330086ab",
+    "type": "deck",
+    "title": "dummy deck",
+    "subject": "…",
+    "tags": [],
+    "author": "LA",
+    "path": "decks/misc/dummy-deck-03330086ab.json",
+    "publishedAt": "2026-12-11T03:22:20.665Z",
+    "cardCount": 6
   }
 ]
