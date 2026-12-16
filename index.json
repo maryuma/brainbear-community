@@ -212,5 +212,19 @@
     "path": "decks/quran/quran-midterms-part-3-3-tajweed-rules-7be0bacae4.json",
     "publishedAt": "2026-12-16T02:23:45.958Z",
     "cardCount": 15
+  },
+  {
+    "id": "8b8c01ff5b",
+    "type": "deck",
+    "title": "Quran Midterms Part 2/3: Main Themes and Lessons",
+    "subject": "Quran",
+    "tags": [
+      "BHA",
+      "Grade 10"
+    ],
+    "author": "Ismaeel",
+    "path": "decks/quran/quran-midterms-part-2-3-main-themes-and-lessons-8b8c01ff5b.json",
+    "publishedAt": "2026-12-16T02:23:57.635Z",
+    "cardCount": 31
   }
 ]
