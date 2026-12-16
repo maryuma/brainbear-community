@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "brainbear.deck.v1",
+  "id": "7be0bacae4",
+  "type": "deck",
+  "title": "Quran Midterms Part 3/3: Tajweed Rules",
+  "subject": "Quran",
+  "description": "",
+  "tags": [
+    "BHA",
+    "Grade 10"
+  ],
+  "cards": [
+    {
+      "front": "Hamzat al-Qat' (همزة القطع)",
+      "back": "A fixed Hamzah that is always pronounced whether starting a word or continuing from a previous word. Written with a Hamzah (ء) above/below Alif (أ / إ), e.g., إِنَّا."
+    },
+    {
+      "front": "Hamzatul-Wasl (همزة الوصل)",
+      "back": "A connecting Hamzah pronounced only when starting a word and dropped when continuing from the previous word without pausing. Written as a plain Alif with a small \"sad\" (ٱ) above it, and never carries a regular Hamzah sign."
+    },
+    {
+      "front": "How is Hamzatul-Wasl in nouns with \"Al\" (ال التعريف) read when starting?",
+      "back": "It always takes a Fathah (ـَ) when starting, e.g., الرَّحْمَـٰنُ, الشَّجَرُ, النَّاسُ."
+    },
+    {
+      "front": "Which seven nouns starting with Hamzatul-Wasl are read with a Kasrah when starting?",
+      "back": "اسْم (name), امْرُؤ (man), امْرَأَة (woman), اثْنَان (two - masc.), اثْنَتَان (two - fem.), ابْن (son), and ابْنَة (daughter)."
+    },
+    {
+      "front": "Third-letter rule for Hamzatul-Wasl in verbs",
+      "back": "To determine the starting vowel, check the vowel on the 3rd letter: Dammah (ـُ) → Hamzah with Dammah (e.g., ادْعُ, اخْرُجْ); Kasrah (ـِ) or Fathah (ـَ) → Hamzah with Kasrah (e.g., اقْرَأْ, اذْهَبُوا)."
+    },
+    {
+      "front": "Hamzatul-Wasl in verbal nouns (المصدر)",
+      "back": "A verbal noun (masdar) beginning with Hamzatul-Wasl is always read with a Kasrah (ـِ) when starting, e.g., اسْتِكْبَارًا, اسْتِغْفَارُ."
+    },
+    {
+      "front": "Exceptional verbs for Hamzatul-Wasl (الأفعال الخمسة المستثناة)",
+      "back": "Five Qur'anic verbs that always start with a Kasrah (ـِ) even though their third letter has a Dammah: ابْنُوا, ائْتُونِي, امْشُوا, اقْضُوا, امْضُوا."
+    },
+    {
+      "front": "Huruf Al-Muqatta'at (Disconnected Letters)",
+      "back": "Opening letters at the beginning of certain surahs read individually by their letter names (e.g., الم = Alif - Lam - Mim, not \"Alam\")."
+    },
+    {
+      "front": "Letters with no madd (No Stretch) in disconnected letters",
+      "back": "Applies only to Alif (ا): it gets 0 counts of stretch because its spelled-out name (\"Alif\") does not contain a long vowel sound in the middle."
+    },
+    {
+      "front": "Mad Tabi'i (Natural Madd) in disconnected letters",
+      "back": "2-count stretch applies to the 5 letters gathered in the phrase \"حي طهر\" (ح، ي، ط، هـ، ر), e.g., طه, يس, حم."
+    },
+    {
+      "front": "Mad Lazim Harfi (Mandatory Letter Madd) in disconnected letters",
+      "back": "6-count stretch applies to the 8 letters gathered in the phrase \"نقص عسلكم\" (ن، ق، ص، ع، س، ل، ك، م)."
+    },
+    {
+      "front": "Exception to the 6-count rule ('Ayn)",
+      "back": "The letter 'Ayn (ع) in كهيعص and عسق can be stretched for either 4 or 6 counts."
+    },
+    {
+      "front": "Mad Lazim Harfi Mukhaffaf (Light Madd in Letters)",
+      "back": "A 6-count stretch on a disconnected letter when there is no shaddah (doubling/merging) after it, e.g., الر, كهيعص."
+    },
+    {
+      "front": "Mad Lazim Harfi Muthaqqal (Heavy Madd in Letters)",
+      "back": "A 6-count stretch on a disconnected letter when it merges into the next letter with a shaddah/ghunnah, e.g., the Lam in الم or the Sin in طسم."
+    },
+    {
+      "front": "Ghunnah in disconnected letters",
+      "back": "A nasal sound held for 2 counts applied to Mim (م) and Nun (ن) when they merge or are recited in disconnected letters, e.g., between Lam and Mim in الم."
+    }
+  ],
+  "author": {
+    "displayName": "Ismaeel"
+  },
+  "license": "CC-BY-4.0",
+  "publishedAt": "2026-12-16T02:23:45.958Z",
+  "ownerHash": "9750a5204ab73151a66970655edfbc65b78f8d8270c61eb8f68b1f3c24137246"
+}
