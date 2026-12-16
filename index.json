@@ -184,5 +184,19 @@
     "path": "decks/misc/dummy-deck-03330086ab.json",
     "publishedAt": "2026-12-11T03:22:20.665Z",
     "cardCount": 6
+  },
+  {
+    "id": "dcbad5ce1f",
+    "type": "deck",
+    "title": "Quran Midterms Part 1/3: Vocabulary",
+    "subject": "Quran",
+    "tags": [
+      "BHA",
+      "Grade 10"
+    ],
+    "author": "Ismaeel",
+    "path": "decks/quran/quran-midterms-part-1-3-vocabulary-dcbad5ce1f.json",
+    "publishedAt": "2026-12-16T02:09:53.988Z",
+    "cardCount": 76
   }
 ]
