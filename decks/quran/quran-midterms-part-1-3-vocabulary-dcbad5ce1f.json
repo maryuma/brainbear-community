@@ -1,0 +1,324 @@
+{
+  "schemaVersion": "brainbear.deck.v1",
+  "id": "dcbad5ce1f",
+  "type": "deck",
+  "title": "Quran Midterms Part 1/3: Vocabulary",
+  "subject": "Quran",
+  "description": "",
+  "tags": [
+    "BHA",
+    "Grade 10"
+  ],
+  "cards": [
+    {
+      "front": "الكتاب المبين",
+      "back": "The clear Book / the manifest Book"
+    },
+    {
+      "front": "لعلكم تعقلون",
+      "back": "So that you may understand / reason"
+    },
+    {
+      "front": "احسن القصص",
+      "back": "The best of stories"
+    },
+    {
+      "front": "الغافلين",
+      "back": "The negligent / heedless ones"
+    },
+    {
+      "front": "ساجدين",
+      "back": "Prostrating"
+    },
+    {
+      "front": "فيكيدوا",
+      "back": "Lest they plot / scheme against you"
+    },
+    {
+      "front": "عدو مبين",
+      "back": "A clear / open enemy"
+    },
+    {
+      "front": "تأويل الأحاديث",
+      "back": "Interpretation of dreams / events"
+    },
+    {
+      "front": "أحب",
+      "back": "More beloved / dearer"
+    },
+    {
+      "front": "عصبة",
+      "back": "A strong group / band"
+    },
+    {
+      "front": "ضلال",
+      "back": "Clear error / astray"
+    },
+    {
+      "front": "اطرحوه",
+      "back": "Cast him / throw him into (a land)"
+    },
+    {
+      "front": "صالحين",
+      "back": "Righteous people"
+    },
+    {
+      "front": "حكيم",
+      "back": "All-Wise"
+    },
+    {
+      "front": "اقتلوا",
+      "back": "Kill (him)"
+    },
+    {
+      "front": "عليم",
+      "back": "All-Knowing"
+    },
+    {
+      "front": "لَيَحْزُنُنِي",
+      "back": "It certainly grieves me / saddens me"
+    },
+    {
+      "front": "الذِّئْبُ",
+      "back": "The wolf"
+    },
+    {
+      "front": "لخاسرون",
+      "back": "Surely losers"
+    },
+    {
+      "front": "وَأَجْمَعُوا",
+      "back": "And they agreed / resolved unanimously"
+    },
+    {
+      "front": "غَيْبَتِ الْجُبِّ",
+      "back": "The bottom / darkness of the well"
+    },
+    {
+      "front": "لَتُنَبِّئَنَّهُم بِأَمْرِهِمْ",
+      "back": "You will surely inform them of this affair of theirs"
+    },
+    {
+      "front": "عشاء",
+      "back": "Night / evening"
+    },
+    {
+      "front": "يَبْكُونَ",
+      "back": "Weeping / crying"
+    },
+    {
+      "front": "نَسْتَبِقُ",
+      "back": "Racing / competing with one another"
+    },
+    {
+      "front": "مَتَّعْنَا",
+      "back": "We have given enjoyment / provided for"
+    },
+    {
+      "front": "صدِقِينَ",
+      "back": "Truthful"
+    },
+    {
+      "front": "سَوَّلَتْ لَكُمْ أَنفُسُكُمْ أَمْرًا",
+      "back": "Your souls have enticed you to something / made a matter seem appealing to you"
+    },
+    {
+      "front": "سيارة",
+      "back": "A passing caravan / travelers"
+    },
+    {
+      "front": "دلوه",
+      "back": "Lowered his bucket (into the well)"
+    },
+    {
+      "front": "بشري",
+      "back": "Good news / glad tidings"
+    },
+    {
+      "front": "غلام",
+      "back": "A boy / youth"
+    },
+    {
+      "front": "بضاعة",
+      "back": "Merchandise / goods"
+    },
+    {
+      "front": "اسروه",
+      "back": "They concealed him / hid him as a secret"
+    },
+    {
+      "front": "ثمن بخس",
+      "back": "A low / paltry price"
+    },
+    {
+      "front": "اكرمي مثواه",
+      "back": "Make his stay honorable / treat him well"
+    },
+    {
+      "front": "ينفعنا",
+      "back": "He may benefit us"
+    },
+    {
+      "front": "مكنا",
+      "back": "We established (him)"
+    },
+    {
+      "front": "بلغ اشده",
+      "back": "He reached full maturity / prime strength"
+    },
+    {
+      "front": "راودته",
+      "back": "She sought to seduce him / tried to entice him"
+    },
+    {
+      "front": "اعرض",
+      "back": "Turn away / ignore it"
+    },
+    {
+      "front": "دبر",
+      "back": "Behind / from the back"
+    },
+    {
+      "front": "الكاذبين",
+      "back": "The liars"
+    },
+    {
+      "front": "الصادقين",
+      "back": "The truthful ones"
+    },
+    {
+      "front": "شاهد",
+      "back": "A witness"
+    },
+    {
+      "front": "معاذ الله",
+      "back": "Allah forbid / I seek refuge in Allah"
+    },
+    {
+      "front": "لا يفلح الظالمون",
+      "back": "Wrongdoers do not succeed / prosper"
+    },
+    {
+      "front": "عبادنا المخلصين",
+      "back": "Our chosen / sincere servants"
+    },
+    {
+      "front": "سمعت",
+      "back": "She heard"
+    },
+    {
+      "front": "اعتدت لهم",
+      "back": "She prepared for them"
+    },
+    {
+      "front": "فاستعصم",
+      "back": "So he sought / maintained chastity and protection (from sin)"
+    },
+    {
+      "front": "قطعن",
+      "back": "They cut (their hands)"
+    },
+    {
+      "front": "ملك كريم",
+      "back": "A noble angel / king"
+    },
+    {
+      "front": "الجاهلين",
+      "back": "The ignorant / foolish ones"
+    },
+    {
+      "front": "فاستجاب",
+      "back": "So (his Lord) responded / answered him"
+    },
+    {
+      "front": "السميع",
+      "back": "The All-Hearing"
+    },
+    {
+      "front": "العليم",
+      "back": "The All-Knowing"
+    },
+    {
+      "front": "الصغرين",
+      "back": "Those brought low / abased / humiliated"
+    },
+    {
+      "front": "فتيان",
+      "back": "Two young men (fellow prisoners)"
+    },
+    {
+      "front": "اعصر خمرا",
+      "back": "Pressing grapes (for wine)"
+    },
+    {
+      "front": "احمل فوق راسي",
+      "back": "Carrying upon my head"
+    },
+    {
+      "front": "خبزا",
+      "back": "Bread"
+    },
+    {
+      "front": "الطير",
+      "back": "The birds"
+    },
+    {
+      "front": "ترزقنه",
+      "back": "The food you are provided / given"
+    },
+    {
+      "front": "ذلكما مما علمني",
+      "back": "That is part of what (my Lord) has taught me"
+    },
+    {
+      "front": "ربي",
+      "back": "My Lord"
+    },
+    {
+      "front": "صَاحِبَي السِّجْنِ",
+      "back": "My two companions of the prison"
+    },
+    {
+      "front": "فضل الله",
+      "back": "The bounty / grace of Allah"
+    },
+    {
+      "front": "القَهَّارِ",
+      "back": "The Irresistible / Supreme Subduer"
+    },
+    {
+      "front": "الدِّينُ الْقَيِّمُ",
+      "back": "The upright / true religion"
+    },
+    {
+      "front": "الْحُكْمُ",
+      "back": "The judgment / command / rule"
+    },
+    {
+      "front": "فَيُصْلِبُ",
+      "back": "And he will be crucified"
+    },
+    {
+      "front": "واتبعت",
+      "back": "And I have followed"
+    },
+    {
+      "front": "أَأَرْبَابٌ مُتَفَرِّقُونَ",
+      "back": "Are separate / diverse lords"
+    },
+    {
+      "front": "خَيْرٌ",
+      "back": "Better"
+    },
+    {
+      "front": "لا يشكرون",
+      "back": "Do not give thanks / are ungrateful"
+    }
+  ],
+  "author": {
+    "displayName": "Ismaeel"
+  },
+  "license": "CC-BY-4.0",
+  "publishedAt": "2026-12-16T02:09:53.988Z",
+  "ownerHash": "9750a5204ab73151a66970655edfbc65b78f8d8270c61eb8f68b1f3c24137246"
+}
